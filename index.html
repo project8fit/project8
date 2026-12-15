@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>פרויקט 8 – מדריכי כושר ותזונה ל-8 שבועות</title>
+<meta name="description" content="שלושה מדריכים דיגיטליים ל-8 שבועות: IRON UP לעלייה במסה, RAZOR לירידה בשומן, REFORGE לריקומפוזישן. אוכל ישראלי זול, אימון פשוט ותוכנית שבועית.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0E0F12;--card:#16181C;--line:#2A2D34;--ink:#F4F1EA;--mut:#C9C5BC;--dim:#A9A59C;--g:#FF7A33;--c:#3DDC97;--r:#5CC8FF}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Heebo,Arial,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{margin:0;line-height:1.1}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:14px 26px;border-radius:14px;text-decoration:none;font-weight:900;font-size:18px;color:#0E0F12}
+.btn:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+header .w{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:18px;flex-wrap:wrap}
+.logo{font-weight:900;font-size:26px}.logo b{color:var(--g)}
+.hero{text-align:center;padding:48px 0 60px}
+.hero .k{color:var(--dim);font-weight:700}
+.hero h1{font-size:clamp(42px,7vw,80px);font-weight:900;letter-spacing:-1.5px;margin:14px 0}
+.hero p{color:var(--mut);max-width:640px;margin:0 auto 26px;font-size:20px}
+.row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;padding-bottom:70px}
+.card{background:var(--card);border-radius:22px;padding:30px;display:flex;flex-direction:column;gap:14px;border-top:6px solid var(--a)}
+.card .t{color:var(--a);font-weight:700;font-size:15px}
+.card h2{font-size:44px;font-weight:900;direction:ltr;text-align:right}
+.card p{margin:0;color:var(--mut)}
+.card ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.card li::before{content:"✓ ";color:var(--a);font-weight:900}
+.buy{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
+.price{font-size:42px;font-weight:900}
+.band{background:var(--card);padding:70px 0}
+.band h2,.sec h2{font-size:clamp(30px,4vw,42px);font-weight:900;margin-bottom:26px}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
+.tabs button{font:inherit;font-weight:700;font-size:18px;min-height:48px;padding:10px 24px;border-radius:999px;border:2px solid var(--a);background:transparent;color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--a);color:#0E0F12}
+.ch{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.ch div{background:var(--bg);border-radius:16px;padding:18px;display:flex;gap:14px}
+.ch b.n{flex:none;width:42px;height:42px;border-radius:12px;background:var(--a);color:#0E0F12;display:grid;place-items:center;font-weight:900}
+.ch span{display:block;color:var(--dim);font-size:15px}
+.sec{padding:70px 0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.steps div{border-top:4px solid var(--ink);padding-top:16px}
+.steps b{display:block;font-size:22px;margin:4px 0}
+.steps small{color:var(--dim);font-weight:700;font-size:15px}
+.steps p{margin:0;color:var(--mut)}
+.faq{max-width:800px}
+.faq div{margin-bottom:22px}.faq b{font-size:20px}.faq p{margin:6px 0 0;color:var(--mut)}
+footer{border-top:1px solid var(--line);color:#8C887F;font-size:14px;padding:36px 0 50px;line-height:1.7}
+footer b{color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="w"><div class="logo">פרויקט<b> 8</b></div><a class="btn" href="#buy" style="background:var(--ink);font-size:16px;min-height:44px;padding:10px 20px">לבחור מדריך</a></div></header>
+
+<section class="hero"><div class="w">
+<div class="k">מדריכים דיגיטליים · 8 שבועות · אוכל אמיתי</div>
+<h1>8 שבועות.<br>גוף <span style="color:var(--g)">חזק</span> יותר.</h1>
+<p>רוצה לעלות במסה, לרדת בשומן או להתחטב? בחר את הדרך שלך. בכל מדריך: תוכנית ברורה לאכילה ולאימון, תפריט שבועי עם כמה אפשרויות לכל ארוחה, ואוכל ישראלי זול – בלי אבקות יקרות.</p>
+<div class="row">
+<a class="btn" href="#iron-up" style="background:var(--g)">אני רוצה לעלות ↑</a>
+<a class="btn" href="#razor" style="background:var(--c)">אני רוצה לרדת ↓</a>
+<a class="btn" href="#reforge" style="background:var(--r)">אני רוצה להתחטב ⟳</a>
+</div>
+</div></section>
+
+<section class="w cards" id="buy">
+<article class="card" id="iron-up" style="--a:var(--g)">
+<div class="t">לרזים שלא מצליחים לעלות</div>
+<h2>IRON UP</h2>
+<p>אוכל "הכול" ולא עולה גרם? המדריך מלמד איך להוסיף מסה בהדרגה ובצורה בריאה – מה לאכול ואיך להתאמן כדי שהמשקל יהפוך לשריר.</p>
+<ul><li>עודף קלורי מתון בלי לספור כל ביס</li><li>6 פעמי אכילה ביום, 3–4 אפשרויות לכל ארוחה</li><li>אימון כוח 3 פעמים בשבוע</li></ul>
+<div class="buy"><span class="price">59 ₪</span><a class="btn" style="background:var(--g)" href="https://icredit.rivhit.co.il/payment/PaymentFullPage.aspx?GroupId=d79d283e-1f44-4660-8a4d-27049f99118b">לקנייה</a></div>
+</article>
+<article class="card" id="razor" style="--a:var(--c)">
+<div class="t">להוריד שומן ולהתחזק</div>
+<h2>RAZOR</h2>
+<p>בלי דיאטת כאסח ובלי לוותר על אוכל אמיתי. המדריך מלמד איך לרדת בשומן בקצב שמחזיק לאורך זמן ולשמור על השריר בדרך.</p>
+<ul><li>גירעון מתון, בלי להיות רעב כל היום</li><li>הצלחת המחטבת ו-5 מתכונים משביעים</li><li>אימון כוח 3 פעמים בשבוע + הליכה יומית</li></ul>
+<div class="buy"><span class="price">59 ₪</span><a class="btn" style="background:var(--c)" href="https://icredit.rivhit.co.il/payment/PaymentFullPage.aspx?GroupId=4b7fa873-5673-49c2-abf4-c7f8192f486a">לקנייה</a></div>
+</article>
+<article class="card" id="reforge" style="--a:var(--r)">
+<div class="t">ל-skinny fat: רזה בבגדים, רך בלי חולצה</div>
+<h2>REFORGE</h2>
+<p>לבנות את הגוף מחדש: שריר עולה ושומן יורד באותה תקופה. המשקל כמעט לא זז – המראה משתנה לגמרי.</p>
+<ul><li>ריקומפוזישן מוסבר בפשטות</li><li>אימון עליון / תחתון 4 פעמים בשבוע</li><li>איך למדוד התקדמות כשהמשקל לא זז</li></ul>
+<div class="buy"><span class="price">59 ₪</span><a class="btn" style="background:var(--r)" href="https://icredit.rivhit.co.il/payment/PaymentFullPage.aspx?GroupId=f401d72f-f378-44ec-80c4-81f1113ceae2">לקנייה</a></div>
+</article>
+</section>
+
+<section class="band"><div class="w">
+<h2>מה מקבלים</h2>
+<div class="tabs" role="tablist" id="tabs">
+<button role="tab" aria-selected="true" data-k="g" style="--a:var(--g)">IRON UP</button>
+<button role="tab" aria-selected="false" data-k="c" style="--a:var(--c)">RAZOR</button>
+<button role="tab" aria-selected="false" data-k="r" style="--a:var(--r)">REFORGE</button>
+</div>
+<div class="ch" id="ch" style="--a:var(--g)"></div>
+</div></section>
+
+<section class="sec"><div class="w">
+<h2>איך זה עובד</h2>
+<div class="steps">
+<div><small>1</small><b>בוחרים מסלול</b><p>IRON UP, RAZOR או REFORGE – לפי המטרה שלך.</p></div>
+<div><small>2</small><b>משלמים בצורה מאובטחת</b><p>תשלום באשראי בדף מאובטח של ריווחית סליקה (iCredit).</p></div>
+<div><small>3</small><b>מורידים מיד</b><p>אחרי התשלום מגיעים לדף ההורדה: מדריך PDF ותוכנית שבועית אינטראקטיבית.</p></div>
+<div><small>4</small><b>8 שבועות של עבודה</b><p>עוקבים אחרי הטבלה השבועית, מתאמנים, ומשווים תמונת לפני ואחרי.</p></div>
+</div>
+</div></section>
+
+<section class="band"><div class="w faq">
+<h2>שאלות נפוצות</h2>
+<div><b>איזה מדריך מתאים לי?</b><p>רזה ורוצה להתמלא – IRON UP. יש שומן שרוצים להוריד – RAZOR. נראה רזה בבגדים אבל רך בלי חולצה – REFORGE.</p></div>
+<div><b>צריך חדר כושר?</b><p>לא חובה. לכל תרגיל יש חלופה לבית, ואפשר לעבור לחדר כושר בהמשך.</p></div>
+<div><b>צריך אבקות או תוספים?</b><p>לא. הכול בנוי מאוכל רגיל שיש בכל סופר.</p></div>
+<div><b>כמה מהר רואים תוצאות?</b><p>זה שונה מאדם לאדם. המדריכים מכוונים לשינוי הדרגתי ובריא, ולא מבטיחים מספר קילו.</p></div>
+<div><b>איך מקבלים את המדריך?</b><p>מיד אחרי התשלום עוברים לדף הורדה. אם משהו לא עבד, שמרו את אישור התשלום ושלחו לנו הודעה – ונשלח את הקבצים.</p></div>
+</div></section>
+
+<footer><div class="w">
+<b>פרויקט 8</b><br>
+המידע במדריכים הוא כללי בלבד ואינו מהווה ייעוץ רפואי או תזונתי אישי, ואינו מחליף התייעצות עם רופא או דיאטן/ית מוסמך/ת. התוצאות משתנות מאדם לאדם ואינן מובטחות. במקרה של מחלה, הריון, רגישות למזון, נטילת תרופות או קושי סביב אכילה, יש להתייעץ עם איש מקצוע לפני תחילת התוכנית. מיועד לגילאי 18+.
+</div></footer>
+
+<script>
+{
+const D={
+g:[['למי המדריך','מה אפשר לצפות באמת'],['העיקרון שמזיז את המשקל','עודף קלורי מתון'],['חלבון והצלחת המנצחת','כמה, מתי ומאיזה אוכל'],['יום אכילה לדוגמה','6 ארוחות מהבוקר עד הלילה'],['5 מתכונים זולים','שייק המסה, שקשוקה, מג\'דרה ועוד'],['רשימת קניות שבועית','מוכנה לצילום מסך לסופר'],['אימון כוח בסיסי','3 פעמים בשבוע, בבית או בחדר'],['תוכנית 8 שבועות','מה עושים בכל שלב'],['תוכנית שבועית אינטראקטיבית','תפריט ואימון לכל יום']],
+c:[['למי המדריך','קצב ירידה בריא'],['העיקרון שמוריד שומן','גירעון מתון, בלי רעב'],['חלבון והצלחת המחטבת','שומרים על השריר'],['יום אכילה לדוגמה','5 ארוחות משביעות'],['5 מתכונים משביעים','מרק עדשים, קערת עוף ועוד'],['רשימת קניות שבועית','מוכנה לצילום מסך לסופר'],['כוח והליכה','3 אימונים בשבוע והליכה יומית'],['תוכנית 8 שבועות','מעקב משקל, היקפים ותמונות'],['תוכנית שבועית אינטראקטיבית','תפריט ואימון לכל יום']],
+r:[['מה זה skinny fat','ולמה דיאטה לבד לא פותרת'],['מה זה ריקומפוזישן','שריר עולה, שומן יורד'],['שלושת העקרונות','כוח, חלבון, אוכל שוויוני'],['תזונה ויום לדוגמה','יום אימון ויום מנוחה'],['5 מתכונים עשירים בחלבון','שקשוקת חלבון ועוד'],['אימון עליון / תחתון','4 פעמים בשבוע'],['תוכנית 8 שבועות','מדידה כשהמשקל לא זז'],['טעויות נפוצות','למה רוב ה-skinny fat נתקעים'],['תוכנית שבועית אינטראקטיבית','תפריט ואימון לכל יום']]};
+const C={g:'var(--g)',c:'var(--c)',r:'var(--r)'};
+const ch=document.getElementById('ch'),tabs=document.getElementById('tabs');
+function show(k){ch.style.setProperty('--a',C[k]);ch.innerHTML=D[k].map((x,i)=>`<div><b class="n">${i+1}</b><p style="margin:0"><b>${x[0]}</b><span>${x[1]}</span></p></div>`).join('');for(const b of tabs.children)b.setAttribute('aria-selected',b.dataset.k===k)}
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(b.dataset.k)});
+show('g');
+}
+</script>
+</body>
+</html>
